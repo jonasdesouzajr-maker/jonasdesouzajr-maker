@@ -1,3 +1,5 @@
+![Jonas Junior — MatchApp Ai, MEMORUNA & ReelForge](github-profile-banner.jpg)
+
 # Hi, I'm Jonas Junior 👋
 
 **Founder & CEO — Adv_Dev_Ops · Independent App Developer · Rio de Janeiro, Brazil**
