@@ -1,39 +1,29 @@
-![Jonas Junior — MatchApp Ai, MEMORUNA & ReelForge](github-profile-banner.jpg)
+![Jonas Junior with MatchApp Ai, MEMORUNA and ReelForge](github-profile-banner.jpg)
 
-# Hi, I'm Jonas Junior 👋
+# Jonas Junior
 
-**Founder & CEO — Adv_Dev_Ops · Independent App Developer · Rio de Janeiro, Brazil**
+**Founder & software engineer · Adv_Dev_Ops · Rio de Janeiro, Brazil**
 
-I build consumer apps solo — from idea to Google Play — with AI at the center: entertainment discovery, memory games, and cinematic 3D battles.
+One evening my partner and I spent so long reading film descriptions that we barely had time left to watch a movie. I built [MatchApp Ai](https://matchapp.tv/) to answer the question we kept asking each other. *What are we both in the mood for tonight?*
 
-## 🚀 My apps
+I work independently, from the first sketch through the Google Play release. My background in search and digital marketing still shapes how I build software. I start with the words people use when they want something but can't quite name it.
 
-### 🎬 MatchApp Ai — Your new Entertainment Ai
+[Read my story](https://matchapp.tv/founder/) · [Try Match Together](https://matchapp.tv/together.html) · [Send feedback](https://matchapp.tv/contact.html)
 
-AI movie & series discovery by mood, with where to stream in your country. 15 languages, Android + Android TV.
+## From my studio
 
-- 🌐 [matchapp.tv](https://matchapp.tv)
-- ▶️ [Google Play](https://play.google.com/store/apps/details?id=com.jonas.papercup)
-- 💻 [Source: matchapp.tv](https://github.com/jonasdesouzajr-maker/matchapp.tv)
+| Project | What you can do | Try it |
+| --- | --- | --- |
+| <img src="studio/matchapp.png" width="44" alt=""><br>**MatchApp Ai** | Pick a mood and a streaming service, or bring two sets of preferences together for one film. | [Web](https://matchapp.tv/) · [Android](https://play.google.com/store/apps/details?id=com.jonas.papercup) |
+| <img src="studio/memoruna.webp" width="44" alt=""><br>**MEMORUNA** | Turn over two cards, remember the animals and find the pairs. Choose a calm round or play against the clock. | [Google Play](https://play.google.com/store/apps/details?id=com.jonas.luminamatch) |
+| <img src="studio/reelforge.jpg" width="44" alt=""><br>**ReelForge: Cinema Clash** | Step onto a film set in a 3D Godot game. Face waves of shadow critics and the boss at the end of each chapter. | [Google Play](https://play.google.com/store/apps/details?id=com.reelforge.cinemaclash) |
 
-### 🧠 MEMORUNA — Memory Game
+## Inside the projects
 
-Animal memory-matching game with 153 levels, Calm & Challenge modes, and online duels.
+- [**matchapp.tv**](https://github.com/jonasdesouzajr-maker/matchapp.tv) brings together the browser experience, regional viewing guides and automated checks for the site.
+- [**MatchApp Ai companion**](https://github.com/jonasdesouzajr-maker/matchapp-ai) pairs a React and TypeScript interface with a local Python companion.
+- [**MEMORUNA content**](https://github.com/jonasdesouzajr-maker/memoruna-content) distributes signed game content separately from Android releases.
 
-- ▶️ [Google Play](https://play.google.com/store/apps/details?id=com.jonas.luminamatch)
+## Connect
 
-### 🎮 ReelForge: Cinema Clash
-
-A 3D battle game across 15 film-genre chapters and 150 stages. Built with Godot.
-
-- ▶️ [Google Play](https://play.google.com/store/apps/details?id=com.reelforge.cinemaclash)
-
-## 🛠️ What I work with
-
-JavaScript · TypeScript · Supabase · Gemini · Godot · Android · Stripe · TMDB · GitHub Pages
-
-## 🔗 Find me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/jonasnjr)
-- 📸 Instagram: [@jonasambrosi](https://www.instagram.com/jonasambrosi) · [@matchapp.tv](https://www.instagram.com/matchapp.tv)
-- 🌐 [matchapp.tv](https://matchapp.tv)
+[LinkedIn](https://www.linkedin.com/in/jonasnjr) · [@jonasambrosi](https://www.instagram.com/jonasambrosi) · [@matchapp.tv](https://www.instagram.com/matchapp.tv) · [matchapp.tv](https://matchapp.tv/)
