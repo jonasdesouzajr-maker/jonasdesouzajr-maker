@@ -1,0 +1,47 @@
+name: Profile checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  profile:
+    name: Verify profile assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check README and local image links
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+
+          root = Path.cwd()
+          readme = Path("README.md").read_text(encoding="utf-8")
+          if not readme.strip():
+              raise SystemExit("Empty profile README")
+          images = re.findall(r'!\[[^\]]*\]\(([^)]+)\)', readme)
+          images += re.findall(r"""<img\b[^>]*?\bsrc=["']([^"']+)["']""", readme, re.I)
+          if not images:
+              raise SystemExit("Missing profile artwork")
+          for image in images:
+              url = urlsplit(image)
+              if url.scheme or url.netloc:
+                  continue
+              path = (root / unquote(url.path)).resolve()
+              if not path.is_relative_to(root) or not path.is_file() or not path.stat().st_size:
+                  raise SystemExit(f"Missing or empty profile image {image}")
+          print(f"Checked {len(images)} profile image references")
+          PY
