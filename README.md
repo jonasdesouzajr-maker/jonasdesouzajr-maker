@@ -16,6 +16,7 @@ I work independently, from the first sketch through the Google Play release. My 
 | --- | --- | --- |
 | <img src="studio/matchapp.png" width="44" alt=""><br>**MatchApp Ai** | Pick a mood and a streaming service, or bring two sets of preferences together for one film. | [Web](https://matchapp.tv/) · [Android](https://play.google.com/store/apps/details?id=com.jonas.papercup) |
 | <img src="studio/memoruna.webp" width="44" alt=""><br>**MEMORUNA** | Turn over two cards, remember the animals and find the pairs. Choose a calm round or play against the clock. | [Google Play](https://play.google.com/store/apps/details?id=com.jonas.luminamatch) |
+| **MatchApp Ai KIDS** | Safe, parent-controlled movie and series discovery for kids, with Lumi. No ads. | Closed testing |
 | <img src="studio/reelforge.jpg" width="44" alt=""><br>**ReelForge: Cinema Clash** | Step onto a film set in a 3D Godot game. Face waves of shadow critics and the boss at the end of each chapter. | [Google Play](https://play.google.com/store/apps/details?id=com.reelforge.cinemaclash) |
 
 ## How does a shared pick work?
